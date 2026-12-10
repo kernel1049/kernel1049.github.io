@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱呦幽_爱呦幽品牌官网_爱呦幽生活方式与产品资讯</title>
+<meta name="description" content="爱呦幽品牌官方网站，聚焦城市轻生活美学，提供爱呦幽系列产品、品牌故事、生活灵感与用户社区资讯，用幽静温柔的方式点亮日常。">
+<meta name="keywords" content="爱呦幽,爱呦幽品牌,爱呦幽官网,爱呦幽生活方式">
+<meta name="author" content="爱呦幽">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.aiyouyou.example.com/">
+<meta property="og:title" content="爱呦幽_爱呦幽品牌官网_爱呦幽生活方式与产品资讯">
+<meta property="og:description" content="爱呦幽品牌官方网站，聚焦城市轻生活美学，提供爱呦幽系列产品、品牌故事、生活灵感与用户社区资讯。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "爱呦幽",
+  "alternateName": "爱呦幽品牌",
+  "url": "https://www.aiyouyou.example.com/",
+  "description": "爱呦幽是一个聚焦城市轻生活美学的品牌，提供香氛、茶饮器物与居家生活产品，倡导幽静而温柔的日常仪式感。",
+  "slogan": "幽一点，爱久一点",
+  "foundingDate": "2019-05-20",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://weibo.example.com/aiyouyou",
+    "https://www.xiaohongshu.example.com/aiyouyou"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#3f6b62;
+  --brand-deep:#254a44;
+  --brand-light:#8fb8ae;
+  --accent:#d98b6a;
+  --accent-soft:#f3ddd2;
+  --ink:#202a28;
+  --ink-soft:#55635f;
+  --paper:#f2f6f3;
+  --card:#ffffff;
+  --line:#d8e3de;
+  --shadow:0 14px 40px rgba(37,74,68,.12);
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(242,246,243,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.16em;color:var(--brand-deep);display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
+.logo span.txt{border-bottom:2px solid var(--accent);padding-bottom:2px}
+.nav-links{display:flex;gap:.35rem;list-style:none;align-items:center}
+.nav-links a{
+  display:inline-block;padding:.45rem .85rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e3ece7;color:var(--brand-deep)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .2rem .2rem .9rem}
+.search-box input{
+  border:0;background:transparent;padding:.35rem .3rem;width:9.5rem;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.4rem .85rem;font-size:.85rem;cursor:pointer;transition:.25s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep)}
+@media(max-width:900px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem 1rem;border-radius:10px}
+  .menu-toggle{display:inline-block}
+  .search-box input{width:7rem}
+}
+@media(max-width:520px){
+  .search-box{display:none}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 80% -10%,rgba(143,184,174,.45),transparent 70%),
+    linear-gradient(160deg,#22443f 0%,#2d5a52 45%,#3f6b62 100%);
+  color:#f4fbf8;
+  padding:clamp(3rem,7vw,6.2rem) 0 clamp(2.6rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(217,139,106,.35),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:2}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(244,251,248,.14);
+  border:1px solid rgba(244,251,248,.3);border-radius:999px;padding:.3rem .9rem;
+  font-size:.82rem;letter-spacing:.08em;margin-bottom:1.2rem;
+}
+.hero h1{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.25;letter-spacing:.02em;font-weight:800;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#f6cbb6}
+.hero p.lead{font-size:clamp(.98rem,1.1vw,1.12rem);color:#d8e9e3;max-width:34rem;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.6rem;font-weight:600;font-size:.95rem;
+  transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#3a2318;box-shadow:0 10px 24px rgba(217,139,106,.35)}
+.btn-primary:hover{background:#e6a184;color:#2f1c13;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#f4fbf8;border-color:rgba(244,251,248,.45)}
+.btn-ghost:hover{background:rgba(244,251,248,.12);color:#fff;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:calc(var(--radius) + 8px);box-shadow:0 26px 60px rgba(0,0,0,.35);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-figure .badge{
+  position:absolute;bottom:1rem;left:-.6rem;background:#fff;color:var(--brand-deep);
+  border-radius:14px;padding:.65rem 1rem;font-size:.82rem;font-weight:600;box-shadow:var(--shadow);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,4vw,3rem);margin-top:2.4rem;position:relative;z-index:2}
+.hero-stats div strong{display:block;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#f6cbb6;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#cfe2db}
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:420px;margin:0 auto}
+}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,5rem) 0}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.6rem,3.5vw,2.6rem)}
+.sec-kicker{color:var(--accent);font-weight:700;letter-spacing:.22em;font-size:.78rem;text-transform:uppercase;display:block;margin-bottom:.55rem}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.35;color:var(--brand-deep);font-weight:800}
+.sec-head p{color:var(--ink-soft);margin-top:.6rem;font-size:.98rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem}
+.about-text p strong{color:var(--brand-deep)}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.4rem}
+.values div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;transition:.25s}
+.values div:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.values strong{display:block;color:var(--brand);font-size:1.35rem;line-height:1.2}
+.values span{font-size:.82rem;color:var(--ink-soft)}
+@media(max-width:820px){
+  .about-grid{grid-template-columns:1fr}
+}
+@media(max-width:460px){
+  .values{grid-template-columns:1fr 1fr}
+}
+
+/* products */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.22s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:clamp(1rem,2.4vw,1.6rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card img{aspect-ratio:5/4;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.74rem;letter-spacing:.12em;color:var(--accent);font-weight:700}
+.card-body h3{font-size:1.08rem;color:var(--brand-deep);line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem}
+.price{color:var(--brand-deep);font-weight:700;font-size:.95rem}
+.icon-btn{
+  border:1px solid var(--line);background:#f7faf8;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.22s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a4a2c;font-weight:600}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+.no-result.show{display:block}
+
+/* story timeline */
+.story{background:linear-gradient(180deg,#eaf1ed,#f2f6f3)}
+.timeline{position:relative;margin-top:.5rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.5rem;bottom:.5rem;width:2px;background:var(--brand-light);opacity:.6}
+.tl-item{position:relative;padding:0 0 1.6rem 1.2rem}
+.tl-item::before{content:"";position:absolute;left:-1.4rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.tl-item h3{font-size:1.05rem;color:var(--brand-deep)}
+.tl-item .year{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.1em}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin-top:.25rem}
+.story-two{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.story-two figure img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.story-two figcaption{font-size:.8rem;color:var(--ink-soft);margin-top:.5rem;text-align:center}
+@media(max-width:800px){
+  .story-two{grid-template-columns:1fr}
+}
+
+/* notes / journal */
+.notes{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:clamp(1rem,2.4vw,1.6rem)}
+.note{border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;background:var(--paper);transition:.28s}
+.note:hover{background:#fff;box-shadow:var(--shadow);transform:translateY(-4px)}
+.note h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.5rem}
+.note p{font-size:.9rem;color:var(--ink-soft)}
+.note .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.78rem;color:var(--ink-soft)}
+.like-btn{
+  border:0;background:transparent;cursor:pointer;color:var(--ink-soft);
+  font-size:.82rem;display:inline-flex;gap:.3rem;align-items:center;padding:.2rem .3rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover{color:var(--accent);background:var(--accent-soft)}
+.like-btn.liked{color:#b8532c;font-weight:700}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{transition:transform .3s;color:var(--accent);font-size:1.2rem;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* community */
+.community{background:linear-gradient(140deg,#2c544d,#3f6b62);color:#eef7f3}
+.community .sec-head h2{color:#fff}
+.community .sec-head p{color:#cfe2db}
+.community .sec-kicker{color:#f6cbb6}
+.comm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.comm-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.3rem 1.2rem;transition:.28s}
+.comm-card:hover{background:rgba(255,255,255,.14);transform:translateY(-4px)}
+.comm-card h3{color:#fff;font-size:1.05rem;margin-bottom:.5rem}
+.comm-card p{color:#cfe2db;font-size:.9rem;margin-bottom:.9rem}
+.comm-card .btn{padding:.5rem 1.2rem;font-size:.85rem}
+.comm-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.btn-light{background:#f4fbf8;color:var(--brand-deep)}
+.btn-light:hover{background:#fff;color:var(--brand-deep);transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#1c3733;color:#c8dcd5;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(1.4rem,4vw,2.6rem)}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#c8dcd5}
+.site-footer a:hover{color:#f6cbb6}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand .logo .txt{border-color:#f6cbb6}
+.foot-brand p{font-size:.86rem;color:#a9c4bb}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#9db7ae}
+.socials{display:flex;gap:.6rem}
+.socials a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.25rem .8rem;font-size:.8rem;transition:.2s}
+.socials a:hover{background:rgba(255,255,255,.1)}
+@media(max-width:840px){
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .foot-grid{grid-template-columns:1fr}
+}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,42,38,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;
+  padding:1.7rem 1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep);font-size:1.2rem;margin-bottom:.7rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.8rem}
+.modal .close{
+  position:absolute;right:.8rem;top:.7rem;border:0;background:#f2f6f3;border-radius:50%;
+  width:34px;height:34px;font-size:1.1rem;cursor:pointer;color:var(--ink-soft);
+}
+.modal .close:hover{background:var(--accent-soft);color:#8a4a2c}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.7rem;color:var(--ink);background:#f8fbf9;
+}
+.modal textarea{min-height:88px;resize:vertical}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:250;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="爱呦幽首页"><span class="dot" aria-hidden="true"></span><span class="txt">爱呦幽</span></a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">品牌故事</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#story">匠心历程</a></li>
+        <li><a href="#notes">幽生活笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">加入社区</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false">
+        <label for="siteSearch" class="skip">搜索爱呦幽产品</label>
+        <input id="siteSearch" type="search" placeholder="搜索爱呦幽产品…" autocomplete="off">
+        <button type="submit" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">爱呦幽 · 城市轻生活美学</span>
+        <h1 id="hero-title">让日常<em>幽</em>一点，<br>让喜欢<em>长久</em>一点</h1>
+        <p class="lead">爱呦幽是一个以香气、器物与节律为核心的生活方式品牌。我们相信，真正打动人的不是喧闹的潮流，而是一段安静的时光、一盏温度刚好的茶，以及那些愿意慢慢陪伴的物件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览爱呦幽产品</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7</strong><span>年品牌沉淀</span></div>
+          <div><strong>36</strong><span>款在售单品</span></div>
+          <div><strong>12</strong><span>座城市体验点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1602874801006-77a5c0d2c4ba?auto=format&fit=crop&w=800&q=70" alt="爱呦幽品牌主视觉：静谧木质桌面上摆放香氛与茶器，营造幽静生活氛围" width="800" height="1000" loading="eager">
+        <figcaption class="badge">幽时刻 · 2026 冬季新品已上线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Brand Story</span>
+        <h2 id="about-title">爱呦幽：把幽静还给生活</h2>
+        <p>从一间小工作室出发，爱呦幽用了七年时间，把“幽”做成一种可以被感知的日常方法。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>爱呦幽</strong>诞生于 2019 年的一个夏日，创始人林幽在一次长谈后写下品牌的第一句话：“不是把生活填满，而是把生活留白。”品牌名中的“爱”是对生活的珍视，“呦”是轻声的招呼，“幽”则是我们想传递的气韵——安静、内敛、有余地。</p>
+          <p>七年间，<strong>爱呦幽</strong>从香氛扩展到茶器、织物与居家香养，形成了以“气味—器物—节律”为轴的产品体系。我们不追逐爆款节奏，而是以季度为单位打磨配方与器型，每一款产品都要经过至少 120 天的使用测试，才允许离开样机间。</p>
+          <p>如今，爱呦幽在杭州、成都、苏州等 12 座城市设有体验点，我们坚持让顾客先闻、先摸、先用，再决定是否带走。因为我们相信，好的生活物件应当经得起时间，也经得起反复使用。</p>
+          <div class="values">
+            <div><strong>幽</strong><span>克制的设计语言</span></div>
+            <div><strong>真</strong><span>可追溯的原料来源</span></div>
+            <div><strong>久</strong><span>经得起时间的产品</span></div>
+          </div>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=70" alt="爱呦幽工作室内景：自然光下的木质陈列架与香氛瓶，体现品牌幽静气质" width="900" height="620" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Collections</span>
+        <h2 id="products-title">爱呦幽产品系列</h2>
+        <p>围绕香气、茶器与居家织物三大方向，我们为不同的生活场景准备了温和而耐看的选择。点击标签筛选，或使用页面上方搜索框查找具体单品。</p>
+      </div>
+      <div class="filters" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="scent">香氛系列</button>
+        <button class="chip" data-filter="tea">茶器系列</button>
+        <button class="chip" data-filter="fabric">居家织物</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="scent" data-name="爱呦幽幽夜香氛蜡烛 晚松款">
+          <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=70" alt="爱呦幽幽夜香氛蜡烛晚松款，玻璃杯中烛光温润，散发雪松与苔藓气息" width="700" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">香氛系列</span>
+            <h3>幽夜香氛蜡烛 · 晚松</h3>
+            <p>雪松、苔藓与一丝冷杉，像冬夜推开木窗后的空气，燃烧时长约 48 小时。</p>
+            <div class="card-foot">
+              <span class="price">￥228</span>
+              <button class="icon-btn fav-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="tea" data-name="爱呦幽半日闲手作陶壶">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="爱呦幽半日闲手作陶壶，粗陶质地与木质茶盘搭配，适合慢饮时光" width="700" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">茶器系列</span>
+            <h3>半日闲手作陶壶</h3>
+            <p>手工拉坯、柴烧落灰，器型圆钝温和。适合二人对饮，也适合一个人慢慢喝完一壶。</p>
+            <div class="card-foot">
+              <span class="price">￥396</span>
+              <button class="icon-btn fav-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="fabric" data-name="爱呦幽云隐亚麻薄毯">
+          <img src="https://images.unsplash.com/photo-1583845112203-29329902332e?auto=format&fit=crop&w=700&q=70" alt="爱呦幽云隐亚麻薄毯，浅绿色织物自然垂落于木椅，展现轻盈居家质感" width="700" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">居家织物</span>
+            <h3>云隐亚麻薄毯</h3>
+            <p>水洗亚麻与棉混纺，透气亲肤。午后搭在膝上，是爱呦幽式休息的标准配置。</p>
+            <div class="card-foot">
+              <span class="price">￥318</span>
+              <button class="icon-btn fav-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="scent" data-name="爱呦幽青苔无火香薰">
+          <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="爱呦幽青苔无火香薰，藤条插入磨砂玻璃瓶，旁边散落几片绿叶" width="700" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">香氛系列</span>
+            <h3>青苔无火香薰</h3>
+            <p>前调青草，中调无花果叶，后调白麝香。扩香范围约 20 平方米，适合书房与玄关。</p>
+            <div class="card-foot">
+              <span class="price">￥259</span>
+              <button class="icon-btn fav-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="tea" data-name="爱呦幽雾白瓷品茗杯对杯">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=70" alt="爱呦幽雾白瓷品茗杯一对，杯壁薄透，置于竹席上，光线柔和" width="700" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">茶器系列</span>
+            <h3>雾白瓷品茗杯 · 对杯</h3>
+            <p>景德镇白瓷手作，釉面略带哑光颗粒。两只一组，适合分享，也适合并排摆着看。</p>
+            <div class="card-foot">
+              <span class="price">￥188</span>
+              <button class="icon-btn fav-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="fabric" data-name="爱呦幽沉水棉麻抱枕">
+          <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=700&q=70" alt="爱呦幽沉水棉麻抱枕，灰绿色布面与浅木沙发相衬，角落有暖色灯光" width="700" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">居家织物</span>
+            <h3>沉水棉麻抱枕</h3>
+            <p>低饱和灰绿，隐纹织法。填充物可拆洗，靠上去有一种被轻轻托住的安稳。</p>
+            <div class="card-foot">
+              <span class="price">￥168</span>
+              <button class="icon-btn fav-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到与“<span id="kwEcho"></span>”相关的爱呦幽产品，试试“香氛”“茶器”或“织物”。</p>
+    </div>
+  </section>
+
+  <section id="story" class="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Our Journey</span>
+        <h2 id="story-title">爱呦幽的七年：从一间小屋到十二座城</h2>
+        <p>我们把这些节点留在这里，不是为了证明规模，而是提醒自己别走太快。</p>
+      </div>
+      <div class="story-two">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="year">2019</span>
+            <h3>爱呦幽工作室成立</h3>
+            <p>在杭州拱墅的一间 28 平方米小屋里，第一版晚松香氛蜡烛完成打样，首批只做了 60 只。</p>
+          </div>
+          <div class="tl-item">
+            <span class="year">2021</span>
+            <h3>茶器系列上线</h3>
+            <p>与景德镇三位年轻陶艺师合作，推出半日闲手作陶壶，确立了“器物要顺手，也要顺手很多年”的标准。</p>
+          </div>
+          <div class="tl-item">
+            <span class="year">2023</span>
+            <h3>第一家线下体验点</h3>
+            <p>杭州天目里体验点开放，设置闻香台与试饮区，顾客可以带着自己的杯子来坐一下午。</p>
+          </div>
+          <div class="tl-item">
+            <span class="year">2025</span>
+            <h3>居家织物线完整</h3>
+            <p>云隐、沉水两个织物系列完成，爱呦幽的产品体系覆盖气味、器物与触感三个维度。</p>
+          </div>
+          <div class="tl-item">
+            <span class="year">2026</span>
+            <h3>十二城体验网络</h3>
+            <p>截至今年冬季，爱呦幽在 12 座城市设有体验点，并上线了会员的“幽时刻”预约制。</p>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=800&q=70" alt="爱呦幽陶艺师在工作室制作陶壶，手部与陶土细节清晰，光线温暖" width="800" height="600" loading="lazy">
+          <figcaption>爱呦幽合作陶艺师在景德镇工作室完成拉坯工序</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Journal</span>
+        <h2 id="notes-title">幽生活笔记</h2>
+        <p>关于气味、器物与节律的三两记录。喜欢的话，点一下爱心，我们会继续写下去。</p>
+      </div>
+      <div class="note-grid">
+        <article class="note">
+          <h3>冬天点香的三件小事</h3>
+          <p>先是给房间留一条缝，再剪短烛芯至 5 毫米，最后让第一层蜡均匀融化。爱呦幽的香氛师说，点蜡这件事和泡茶一样，讲究的是耐心。</p>
+          <div class="meta"><span>2026-11-18 · 香氛</span><button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>128</b></button></div>
+        </article>
+        <article class="note">
+          <h3>一把壶的日常保养</h3>
+          <p>陶壶不需要过度清洁。用温水冲净、自然阴干，偶尔用茶汤养一养内壁。爱呦幽的器物顾问提醒，别用洗洁精，也别急着收进柜子。</p>
+          <div class="meta"><span>2026-10-29 · 茶器</span><button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>96</b></button></div>
+        </article>
+        <article class="note">
+          <h3>把周末下午交给一块毯子</h3>
+          <p>不设闹钟，不刷消息。亚麻薄毯搭在膝上，手边一杯温水，窗外有风。爱呦幽想推荐的休息方式，朴素到几乎不需要说明。</p>
+          <div class="meta"><span>2026-10-12 · 织物</span><button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>173</b></button></div>
+        </article>
+        <article class="note">
+          <h3>玄关的气味，是回家的第一句招呼</h3>
+          <p>青苔无火香薰放在鞋柜上方，藤条每周翻转一次。爱呦幽的香氛师建议，玄关用清淡的绿调，不要把甜香留在进门的位置。</p>
+          <div class="meta"><span>2026-09-27 · 香氛</span><button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>141</b></button></div>
+        </article>
+        <article class="note">
+          <h3>一对杯子的相遇</h3>
+          <p>雾白瓷对杯最初是为两个人设计的，后来我们发现，很多人买来是给自己用的。一只泡茶，一只温水，并排放着也很好。</p>
+          <div class="meta"><span>2026-09-09 · 茶器</span><button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>88</b></button></div>
+        </article>
+        <article class="note">
+          <h3>抱枕的填充物，我们换了三次</h3>
+          <p>从羽绒到记忆棉，最后定在可拆洗的植物纤维。爱呦幽的产品团队花了三个月，只为找到一个“靠上去不会陷得太深”的软硬度。</p>
+          <div class="meta"><span>2026-08-21 · 织物</span><button class="like-btn" type="button" aria-pressed="false">♡ 赞 <b>112</b></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于爱呦幽的常见问题</h2>
+        <p>购买、使用与售后方面的高频疑问，点击展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱呦幽的香氛产品适合敏感人群吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>爱呦幽香氛使用植物蜡与低致敏香精配方，并标注完整成分。对气味敏感的人群，建议先在体验点试闻，或选择扩香范围较小的青苔无火香薰。若家中有宠物或婴幼儿，建议保持通风并避免长时间点燃。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手作陶器有细微色差，是质量问题吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。爱呦幽的陶器均为手工拉坯与柴烧，落灰、火痕与釉面颗粒属于工艺特征，每一只都不完全相同。我们会在发货前做漏水与耐热测试，但无法保证器型与图片完全一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">织物产品可以机洗吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>云隐亚麻薄毯与沉水棉麻抱枕套均可机洗，建议使用 30℃ 以下轻柔模式，自然阴干，避免暴晒。抱枕内芯不可水洗，晾晒即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱呦幽支持线下体验与自提吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。杭州、成都、苏州等 12 座城市的爱呦幽体验点提供试闻、试饮与自提服务，部分城市可预约“幽时刻”静坐体验。预订后请在 72 小时内到店。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">购买后出现问题如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>自签收之日起 7 天内，未使用商品支持退换；出现破裂、渗漏等运输问题，请在 48 小时内拍照联系客服，爱呦幽将安排补发或退款。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="community" aria-labelledby="comm-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Community</span>
+        <h2 id="comm-title">加入爱呦幽的生活方式社区</h2>
+        <p>我们每月组织一次“幽时刻”活动：闻香、泡茶、做一点无用的小事。欢迎把你的日常分享给我们。</p>
+      </div>
+      <div class="comm-grid">
+        <div class="comm-card">
+          <h3>幽时刻 · 线下静坐</h3>
+          <p>每月第二个周六下午，在体验点留 90 分钟，不看手机，只喝茶。名额有限，需提前预约。</p>
+          <button class="btn btn-light open-modal" data-modal="signup">预约名额</button>
+        </div>
+        <div class="comm-card">
+          <h3>气味手记投稿</h3>
+          <p>写下你与某种气味有关的记忆，入选稿件将刊载于爱呦幽季刊，并获赠当季新品。</p>
+          <button class="btn btn-light open-modal" data-modal="submit">我要投稿</button>
+        </div>
+        <div class="comm-card">
+          <h3>新品试用计划</h3>
+          <p>每季开放 100 个试用名额，试用者需提交 120 天使用记录，帮助爱呦幽把产品做得更慢一点。</p>
+          <button class="btn btn-light open-modal" data-modal="apply">申请试用</button>
+        </div>
+      </div>
+      <div class="comm-actions">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享爱呦幽给朋友</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        <button class="btn btn-ghost open-modal" data-modal="report" type="button">内容反馈</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span><span class="txt">爱呦幽</span></a>
+        <p>爱呦幽，城市轻生活美学品牌。以气味、器物与节律，陪伴每一个愿意慢下来的日常。</p>
+        <div class="socials" aria-label="社交媒体">
+          <a href="#community">微博</a>
+          <a href="#community">小红书</a>
+          <a href="#community">微信</a>
+        </div>
+      </div>
+      <div>
+        <h3>爱呦幽产品</h3>
+        <ul>
+          <li><a href="#products">香氛系列</a></li>
+          <li><a href="#products">茶器系列</a></li>
+          <li><a href="#products">居家织物</a></li>
+          <li><a href="#products">当季新品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#story">匠心历程</a></li>
+          <li><a href="#notes">幽生活笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>客服时间：10:00–19:00</li>
+          <li>邮箱：hello@aiyouyou.example.com</li>
+          <li>体验点：杭州 · 成都 · 苏州等 12 城</li>
+          <li><a href="#community">加入爱呦幽社区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 爱呦幽品牌 版权所有</span>
+      <span>爱呦幽 · 幽一点，爱久一点</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约</h3>
+    <p id="modalDesc"></p>
+    <form id="modalForm">
+      <input type="text" id="modalName" placeholder="你的称呼" aria-label="你的称呼" required>
+      <input type="email" id="modalMail" placeholder="联系邮箱" aria-label="联系邮箱" required>
+      <textarea id="modalMsg" placeholder="想说的话（选填）" aria-label="想说的话"></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交</button>
+    </form>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var links = navLinks.querySelectorAll('a');
+  links.forEach(function(a){
+    a.addEventListener('click', function(){
+      links.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 产品筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var searchInput = document.getElementById('siteSearch');
+  var noResult = document.getElementById('noResult');
+  var kwEcho = document.getElementById('kwEcho');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchKw = (!kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    kwEcho.textContent = searchInput.value.trim();
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选爱呦幽产品');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+      showToast(on ? '已加入爱呦幽收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var modalConf = {
+    signup: {t:'预约“幽时刻”线下静坐', d:'请留下称呼与邮箱，爱呦幽体验顾问将与你确认场次。'},
+    submit: {t:'气味手记投稿', d:'写下你与气味有关的记忆，入选后将刊载于爱呦幽季刊，请留下联系方式。'},
+    apply: {t:'申请新品试用', d:'每季 100 个名额，提交后需完成 120 天使用记录。请留下称呼与邮箱。'},
+    report: {t:'内容反馈', d:'如发现页面信息有误或内容问题，请告诉我们，爱呦幽会尽快核实处理。'}
+  };
+  function openModal(key){
+    var conf = modalConf[key] || modalConf.signup;
+    modalTitle.textContent = conf.t;
+    modalDesc.textContent = conf.d;
+    mask.classList.add('show');
+    document.getElementById('modalName').focus();
+  }
+  document.querySelectorAll('.open-modal').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-modal')); });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') mask.classList.remove('show'); });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    mask.classList.remove('show');
+    modalForm.reset();
+    showToast('已收到，感谢你与爱呦幽同行');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(done);
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'爱呦幽 · 城市轻生活美学', url:url}).catch(function(){});
+    }else{
+      showToast('复制链接分享爱呦幽给朋友吧');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).catch(function(){});
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
